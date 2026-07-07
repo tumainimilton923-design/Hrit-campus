@@ -1,74 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sw">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HRIT Smart Campus - Dodoma</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HRIT Campus - Usajili</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+    .container { max-width: 400px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px #ccc; }
+    input, button { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ddd; border-radius: 4px; }
+    button { background: #28a745; color: white; border: none; cursor: pointer; }
+    button:hover { background: #218838; }
+    h2 { text-align: center; color: #333; }
+  </style>
 </head>
 <body>
-    <div id="sidebar" class="sidebar">
-        <div class="sidebar-header">
-            <span></span>
-            <h3>HRIT Campus</h3>
-            <span class="close-btn" onclick="toggleSidebar()">×</span>
-        </div>
-        <div id="sidebarMenu"></div>
-    </div>
-    <div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+  <div class="container">
+    <h2>Usajili wa Mwanafunzi</h2>
+    <form id="studentForm">
+      <input type="text" id="name" name="name" placeholder="Jina Kamili" required>
+      <input type="text" id="class" name="class" placeholder="Darasa" required>
+      <input type="tel" id="phone" name="phone" placeholder="Namba ya Simu" required>
+      <button type="submit">Register</button>
+    </form>
+  </div>
 
-    <header>
-        <div class="top-bar">
-            <div class="logo">
-                <span></span>
-                <div>
-                    <h1>HRIT Smart Campus</h1>
-                    <p>Health Record And Information Technology - Dodoma</p>
-                </div>
-            </div>
-            <div class="hamburger" onclick="toggleSidebar()">☰</div>
-        </div>
-    </header>
-
-    <main>
-        <div id="loginBox" class="card login-card">
-            <h2>HRIT</h2>
-            <input type="text" id="user" placeholder="Username">
-            <div class="pass-wrapper">
-                <input type="password" id="pass" placeholder="Password" autocomplete="off">
-                <span onclick="togglePass()" class="eye"></span>
-            </div>
-            <button onclick="login()">Login</button>
-            <p style="font-size:14px;color:gray"></p>
-            <p>Don't have an account? <a href="#" onclick="showRegister()">Register here</a></p>
-        </div>
-
-        <div id="registerBox" class="card login-card" style="display:none;">
-            <h2>📝 Register HRIT Student</h2>
-            <input type="text" id="regName" placeholder="Full Name" required>
-            <input type="text" id="regUser" placeholder="Username" required>
-            <input type="email" id="regEmail" placeholder="Email" required>
-            <select id="regLevel" required><option value="">Select Level</option><option value="4">Level 4</option><option value="5">Level 5</option><option value="6">Level 6</option></select>
-            <input type="text" id="regPhone" placeholder="Phone: 2557XXXXXXX" required>
-            <div class="pass-wrapper">
-                <input type="password" id="regPass" placeholder="Password" required autocomplete="new-password">
-                <span onclick="toggleRegPass()" class="eye"></span>
-            </div>
-            <button onclick="registerStudent()">Register</button>
-            <p><a href="#" onclick="backToLogin()">Back to Login</a></p>
-        </div>
-
-        <div id="dashboard" style="display:none;"><div id="mainContent"></div></div>
-    </main>
-
-    <!-- AI CHATBOT -->
-    <div id="aiChat" class="ai-chat-box" style="display:none;">
-        <div class="ai-header">🤖 HRIT-BOT Assistant <span onclick="toggleAI()">×</span></div>
-        <div id="aiMessages"></div>
-        <div style="display:flex"><input id="aiInput" placeholder="Ask me about HRIT..."><button onclick="sendAI()">Send</button></div>
-    </div>
-    <button id="aiBtn" class="ai-btn" onclick="toggleAI()">🤖</button>
-
-<script type="module" src="script.js"></script>
+  <!-- HII LINE INAUUNGANISHA NA SCRIPT.JS -->
+  <script type="module" src="script.js"></script>
 </body>
 </html>
